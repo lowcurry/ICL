@@ -1,0 +1,12 @@
+defaults:
+  target_pool_size: 256
+  selection_mode: rl
+  target_label_budget: 64
+  deterministic: true
+seeds: [11, 23, 37, 53, 71]
+reference: shot_4
+experiments:
+  shot_1: {k: 1}
+  shot_2: {k: 2}
+  shot_3: {k: 3}
+  shot_4: {k: 4}

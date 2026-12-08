@@ -1,0 +1,23 @@
+defaults:
+  k: 4
+  target_pool_size: 256
+  target_label_budget: 64
+  rl_episodes: 100
+  retrieval: tfidf
+  eval_sampling: natural
+  deterministic: true
+  save_training_artifacts: true
+seeds: [11, 23, 37, 53, 71]
+reference: full
+experiments:
+  full: {selection_mode: rl}
+  no_source_filter: {selection_mode: rl, disable_source_filter: true}
+  no_retrieval: {selection_mode: rl, disable_semantic_retrieval: true}
+  zero_shot: {selection_mode: zero_shot}
+  tfidf_topk: {selection_mode: tfidf_topk}
+  graph_retrieval: {selection_mode: retrieval_topk, retrieval: graph}
+  in_task: {selection_mode: in_task}
+  greedy_reward: {selection_mode: greedy_reward}
+  reward_beam: {selection_mode: reward_beam}
+  ppo_greedy: {selection_mode: ppo_greedy}
+  ppo_beam: {selection_mode: ppo_beam}

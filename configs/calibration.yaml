@@ -1,0 +1,11 @@
+defaults:
+  k: 4
+  target_pool_size: 256
+  target_label_budget: 64
+  rl_episodes: 100
+  deterministic: true
+seeds: [11, 23, 37, 53, 71]
+reference: raw
+experiments:
+  raw: {selection_mode: rl}
+  temperature: {selection_mode: rl, calibrate: true}

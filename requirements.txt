@@ -1,0 +1,8 @@
+torch>=2.6,<3
+transformers>=4.52,<5
+datasets==3.6.0
+pyarrow>=19,<21
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+scipy>=1.13,<2
+PyYAML>=6,<7

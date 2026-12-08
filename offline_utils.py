@@ -11,34 +11,29 @@ from datasets import Dataset, DatasetDict, load_dataset as hf_load_dataset
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
-ICLTEST_ROOT = "/home/hyq/Icltest111"
-DATA_ROOT = os.path.join(ICLTEST_ROOT, "data")
-SUMMARY_ROOT = os.path.join(ICLTEST_ROOT, "summary")
-
-LOCAL_DATASETS_ROOT = "/home/hyq/datasets"
-LOCAL_LLAMA_7B = "/home/hyq/models/llama-2-7b"
-LOCAL_LLAMA_13B = "/home/hyq/models/llama-2-13b"
-
-for _path in [DATA_ROOT, SUMMARY_ROOT]:
-    os.makedirs(_path, exist_ok=True)
-
+PROJECT_ROOT = Path(__file__).resolve().parent
+ICLTEST_ROOT = str(PROJECT_ROOT)
+DATA_ROOT = str(PROJECT_ROOT / "data")
+SUMMARY_ROOT = str(PROJECT_ROOT / "summary")
+LOCAL_DATASETS_ROOT = str(PROJECT_ROOT / "datasets")
+LOCAL_LLAMA_7B = str(PROJECT_ROOT / "models" / "llama-2-7b")
+LOCAL_LLAMA_13B = str(PROJECT_ROOT / "models" / "llama-2-13b")
+LOCAL_REWARD_MODEL = str(PROJECT_ROOT / "models" / "llama-3.2-1b")
 
 FINANCIAL_PHRASEBANK_TEST_SIZE = 0.2
 FINANCIAL_PHRASEBANK_SPLIT_SEED = 42
 
 
-def set_offline_env(cuda_visible_devices: str = "0") -> None:
-    os.environ["CUDA_VISIBLE_DEVICES"] = str(cuda_visible_devices)
-    os.environ["TRANSFORMERS_OFFLINE"] = "1"
-    os.environ["HF_DATASETS_OFFLINE"] = "1"
-    os.environ["HF_HUB_OFFLINE"] = "1"
+def configure_data_root(path: str | Path) -> None:
+    global LOCAL_DATASETS_ROOT
+    LOCAL_DATASETS_ROOT = str(resolve_project_path(path))
+    if not Path(LOCAL_DATASETS_ROOT).is_dir():
+        raise FileNotFoundError(f"Dataset directory missing: {LOCAL_DATASETS_ROOT}")
 
 
-def apply_offline_env(cuda_visible_devices: str = "0") -> None:
-    set_offline_env(cuda_visible_devices)
-
-
-set_offline_env("0")
+def resolve_project_path(path: str | Path) -> Path:
+    path = Path(path).expanduser()
+    return (PROJECT_ROOT / path).resolve()
 
 
 def ensure_dir(path: str) -> str:
@@ -98,33 +93,32 @@ def resolve_llama_model_path(model_name: Optional[str]) -> str:
         return LOCAL_LLAMA_7B
     if model_name in aliases_13b:
         return LOCAL_LLAMA_13B
-    return str(model_name)
+    return str(resolve_project_path(model_name))
 
 
-def load_local_causal_lm(
-    model_name: str,
-    device: str = "cuda:0",
-    torch_dtype=torch.float16,
-):
+def resolve_device(device: str) -> str:
+    if device != "auto":
+        return device
+    if torch.cuda.is_available():
+        return "cuda:0"
+    if torch.backends.mps.is_available():
+        return "mps"
+    return "cpu"
+
+
+def load_local_causal_lm(model_name: str, device: str = "auto", torch_dtype=None):
     local_model = resolve_llama_model_path(model_name)
+    if not Path(local_model).is_dir():
+        raise FileNotFoundError(f"Local model directory missing: {local_model}. Set --model or --reward-model.")
 
-    if not os.path.exists(local_model):
-        raise FileNotFoundError(
-            f"Local model path not found: {local_model}. Original model_name={model_name}"
-        )
-
-    tokenizer = AutoTokenizer.from_pretrained(local_model, local_files_only=True)
+    device = resolve_device(device)
+    dtype = torch_dtype or (torch.float32 if device == "cpu" else torch.float16)
+    tokenizer = AutoTokenizer.from_pretrained(local_model, local_files_only=True, trust_remote_code=False)
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
-    tokenizer.truncation_side = "left"
-
     model = AutoModelForCausalLM.from_pretrained(
-        local_model,
-        dtype=torch_dtype,
-        trust_remote_code=False,
-        device_map=device,
-        local_files_only=True,
-    ).eval()
+        local_model, torch_dtype=dtype, trust_remote_code=False, local_files_only=True,
+    ).to(device).eval()
     return model, tokenizer
 
 
@@ -132,7 +126,8 @@ def _load_parquet_dataset_from_files(files_by_split: Dict[str, Path]) -> Dataset
     normalized = {k: str(v) for k, v in files_by_split.items() if Path(v).exists()}
     if not normalized:
         raise FileNotFoundError(f"No parquet files found from: {files_by_split}")
-    return hf_load_dataset("parquet", data_files=normalized)
+    return DatasetDict({split: Dataset.from_parquet(path, cache_dir=str(PROJECT_ROOT / ".cache" / "datasets"))
+                        for split, path in normalized.items()})
 
 
 def _load_simple_parquet_dir(dir_name: str) -> DatasetDict:
@@ -214,7 +209,7 @@ def _parse_financial_phrasebank_local() -> DatasetDict:
         / "Sentences_AllAgree.txt"
     )
     rows = []
-    with open(path, "r", encoding="utf-8", errors="ignore") as handle:
+    with open(path, "r", encoding="utf-8") as handle:
         for raw_line in handle:
             line = raw_line.strip()
             if not line:
@@ -408,7 +403,7 @@ def _load_social_iqa_local() -> DatasetDict:
 def load_dataset_offline(
     path_or_name: str,
     name: Optional[str] = None,
-    cache_dir: str = LOCAL_DATASETS_ROOT,
+    cache_dir: Optional[str] = None,
     **kwargs,
 ):
     clean_kwargs = dict(kwargs)
@@ -438,7 +433,7 @@ def load_dataset_offline(
     if direct_path.exists():
         return hf_load_dataset(str(direct_path), **clean_kwargs)
 
-    local_path = Path(cache_dir) / path_or_name
+    local_path = Path(cache_dir or LOCAL_DATASETS_ROOT) / path_or_name
     if local_path.exists():
         return hf_load_dataset(str(local_path), **clean_kwargs)
 

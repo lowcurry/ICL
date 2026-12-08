@@ -1,0 +1,277 @@
+{
+  "files": [
+    {
+      "repository": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "path": "qqp/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp/test-00000-of-00001.parquet",
+      "download_sha256": "95d5d1efcfa3ff7e090565e98085770b3497aad8dbcf12996412b23d2fb669e8",
+      "file": "glue/qqp/test-00000-of-00001.parquet",
+      "rows": 390965,
+      "sha256": "95d5d1efcfa3ff7e090565e98085770b3497aad8dbcf12996412b23d2fb669e8"
+    },
+    {
+      "repository": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "path": "qqp/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp/train-00000-of-00001.parquet",
+      "download_sha256": "4d6f02e643f7c36e9a4f7d4971a5ee9bd74063a319452fe6c87850c739774cd7",
+      "file": "glue/qqp/train-00000-of-00001.parquet",
+      "rows": 363846,
+      "sha256": "4d6f02e643f7c36e9a4f7d4971a5ee9bd74063a319452fe6c87850c739774cd7"
+    },
+    {
+      "repository": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "path": "qqp/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp/validation-00000-of-00001.parquet",
+      "download_sha256": "efd86a539c412d74874ee451573d7bd142f56c47fe36de033b9f367d8bb0fa71",
+      "file": "glue/qqp/validation-00000-of-00001.parquet",
+      "rows": 40430,
+      "sha256": "efd86a539c412d74874ee451573d7bd142f56c47fe36de033b9f367d8bb0fa71"
+    },
+    {
+      "repository": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "path": "sst2/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/sst2/test-00000-of-00001.parquet",
+      "download_sha256": "e9d23cf0067211d2baf018328b507f5153fb6704d75117295a8bda47c7adccb1",
+      "file": "glue/sst2/test-00000-of-00001.parquet",
+      "rows": 1821,
+      "sha256": "e9d23cf0067211d2baf018328b507f5153fb6704d75117295a8bda47c7adccb1"
+    },
+    {
+      "repository": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "path": "sst2/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/sst2/train-00000-of-00001.parquet",
+      "download_sha256": "66a253e67968acfabcbe49dbe9da964b42ac1c851c40ab760e8c8942efdb3229",
+      "file": "glue/sst2/train-00000-of-00001.parquet",
+      "rows": 67349,
+      "sha256": "66a253e67968acfabcbe49dbe9da964b42ac1c851c40ab760e8c8942efdb3229"
+    },
+    {
+      "repository": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "path": "sst2/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/sst2/validation-00000-of-00001.parquet",
+      "download_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+      "file": "glue/sst2/validation-00000-of-00001.parquet",
+      "rows": 872,
+      "sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b"
+    },
+    {
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "path": "ARC-Challenge/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet",
+      "download_sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+      "file": "ai2_arc/ARC-Challenge/test-00000-of-00001.parquet",
+      "rows": 1172,
+      "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+    },
+    {
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "path": "ARC-Challenge/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/train-00000-of-00001.parquet",
+      "download_sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+      "file": "ai2_arc/ARC-Challenge/train-00000-of-00001.parquet",
+      "rows": 1119,
+      "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb"
+    },
+    {
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "path": "ARC-Challenge/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/validation-00000-of-00001.parquet",
+      "download_sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05",
+      "file": "ai2_arc/ARC-Challenge/validation-00000-of-00001.parquet",
+      "rows": 299,
+      "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05"
+    },
+    {
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "path": "ARC-Easy/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/test-00000-of-00001.parquet",
+      "download_sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+      "file": "ai2_arc/ARC-Easy/test-00000-of-00001.parquet",
+      "rows": 2376,
+      "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177"
+    },
+    {
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "path": "ARC-Easy/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/train-00000-of-00001.parquet",
+      "download_sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5",
+      "file": "ai2_arc/ARC-Easy/train-00000-of-00001.parquet",
+      "rows": 2251,
+      "sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5"
+    },
+    {
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "path": "ARC-Easy/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/validation-00000-of-00001.parquet",
+      "download_sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74",
+      "file": "ai2_arc/ARC-Easy/validation-00000-of-00001.parquet",
+      "rows": 570,
+      "sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74"
+    },
+    {
+      "repository": "tau/commonsense_qa",
+      "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+      "path": "data/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/test-00000-of-00001.parquet",
+      "download_sha256": "19efe93223d1712397aaa44b3adc07f4fa50349206a611ca4f33afbec661fa5e",
+      "file": "commonsense_qa/test-00000-of-00001.parquet",
+      "rows": 1140,
+      "sha256": "19efe93223d1712397aaa44b3adc07f4fa50349206a611ca4f33afbec661fa5e"
+    },
+    {
+      "repository": "tau/commonsense_qa",
+      "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+      "path": "data/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/train-00000-of-00001.parquet",
+      "download_sha256": "b0449767ed986bfc2ca52b1244a46ef12f732756727f3cb0a4ab69ac8b3d282b",
+      "file": "commonsense_qa/train-00000-of-00001.parquet",
+      "rows": 9741,
+      "sha256": "b0449767ed986bfc2ca52b1244a46ef12f732756727f3cb0a4ab69ac8b3d282b"
+    },
+    {
+      "repository": "tau/commonsense_qa",
+      "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+      "path": "data/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/validation-00000-of-00001.parquet",
+      "download_sha256": "bdbd9bf9cc4d2349b24901038b2ab2f58e10e4e507ad2fd425dca55cd3cb6660",
+      "file": "commonsense_qa/validation-00000-of-00001.parquet",
+      "rows": 1221,
+      "sha256": "bdbd9bf9cc4d2349b24901038b2ab2f58e10e4e507ad2fd425dca55cd3cb6660"
+    },
+    {
+      "repository": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "path": "all/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/ehovy/race/resolve/2fec9fd81f1dc971569a9b729c43f2f0e6436637/all/test-00000-of-00001.parquet",
+      "download_sha256": "442e6b5f22f525811544016552b2ee7d8d1b8ef31e989132edc86e7925f94136",
+      "file": "race/test-00000-of-00001.parquet",
+      "rows": 4934,
+      "sha256": "442e6b5f22f525811544016552b2ee7d8d1b8ef31e989132edc86e7925f94136"
+    },
+    {
+      "repository": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "path": "all/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/ehovy/race/resolve/2fec9fd81f1dc971569a9b729c43f2f0e6436637/all/train-00000-of-00001.parquet",
+      "download_sha256": "d9986432dc7b5ced3d3e9372573eafdcfa599920bb5e65bbbdc245df3abfd09e",
+      "file": "race/train-00000-of-00001.parquet",
+      "rows": 87866,
+      "sha256": "d9986432dc7b5ced3d3e9372573eafdcfa599920bb5e65bbbdc245df3abfd09e"
+    },
+    {
+      "repository": "ehovy/race",
+      "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+      "path": "all/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/ehovy/race/resolve/2fec9fd81f1dc971569a9b729c43f2f0e6436637/all/validation-00000-of-00001.parquet",
+      "download_sha256": "2b3668ef8556831d174fab9cf9a7557e565a312034bce715a28e116903fa6a53",
+      "file": "race/validation-00000-of-00001.parquet",
+      "rows": 4887,
+      "sha256": "2b3668ef8556831d174fab9cf9a7557e565a312034bce715a28e116903fa6a53"
+    },
+    {
+      "repository": "openlifescienceai/medmcqa",
+      "revision": "91c6572c454088bf71b679ad90aa8dffcd0d5868",
+      "path": "data/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/resolve/91c6572c454088bf71b679ad90aa8dffcd0d5868/data/test-00000-of-00001.parquet",
+      "download_sha256": "1d308841f0c82df363d3d638b33b69b8abd266b1e615ae5d2607dbb24c70beb1",
+      "file": "medmcqa/test-00000-of-00001.parquet",
+      "rows": 6150,
+      "sha256": "1d308841f0c82df363d3d638b33b69b8abd266b1e615ae5d2607dbb24c70beb1"
+    },
+    {
+      "repository": "openlifescienceai/medmcqa",
+      "revision": "91c6572c454088bf71b679ad90aa8dffcd0d5868",
+      "path": "data/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/resolve/91c6572c454088bf71b679ad90aa8dffcd0d5868/data/train-00000-of-00001.parquet",
+      "download_sha256": "b119434ba551517a6ec0ba1f7e0b4c029165ed284a4704f262ce37c791c493c5",
+      "file": "medmcqa/train-00000-of-00001.parquet",
+      "rows": 182822,
+      "sha256": "b119434ba551517a6ec0ba1f7e0b4c029165ed284a4704f262ce37c791c493c5"
+    },
+    {
+      "repository": "openlifescienceai/medmcqa",
+      "revision": "91c6572c454088bf71b679ad90aa8dffcd0d5868",
+      "path": "data/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/resolve/91c6572c454088bf71b679ad90aa8dffcd0d5868/data/validation-00000-of-00001.parquet",
+      "download_sha256": "b768a1ea34afc9f80d3106d9b21f80fa8a00ec450a1f6cd641af72ca9e591021",
+      "file": "medmcqa/validation-00000-of-00001.parquet",
+      "rows": 4183,
+      "sha256": "b768a1ea34afc9f80d3106d9b21f80fa8a00ec450a1f6cd641af72ca9e591021"
+    },
+    {
+      "repository": "allenai/sciq",
+      "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "path": "data/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/sciq/resolve/2c94ad3e1aafab77146f384e23536f97a4849815/data/test-00000-of-00001.parquet",
+      "download_sha256": "3a719356a29b127fc54ef3c7f51a034db4bd105d5717215e8c85d2aa58d60667",
+      "file": "sciq/test-00000-of-00001.parquet",
+      "rows": 1000,
+      "sha256": "3a719356a29b127fc54ef3c7f51a034db4bd105d5717215e8c85d2aa58d60667"
+    },
+    {
+      "repository": "allenai/sciq",
+      "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "path": "data/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/sciq/resolve/2c94ad3e1aafab77146f384e23536f97a4849815/data/train-00000-of-00001.parquet",
+      "download_sha256": "19644360954006d06e9ad3df07bddb34f8535c081b831d48f604603c713ac167",
+      "file": "sciq/train-00000-of-00001.parquet",
+      "rows": 11679,
+      "sha256": "19644360954006d06e9ad3df07bddb34f8535c081b831d48f604603c713ac167"
+    },
+    {
+      "repository": "allenai/sciq",
+      "revision": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "path": "data/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/allenai/sciq/resolve/2c94ad3e1aafab77146f384e23536f97a4849815/data/validation-00000-of-00001.parquet",
+      "download_sha256": "455dd9f1d725cd3ecbce369799a2fbbdbbfecf51ab84a86d56ba3370dc847b8a",
+      "file": "sciq/validation-00000-of-00001.parquet",
+      "rows": 1000,
+      "sha256": "455dd9f1d725cd3ecbce369799a2fbbdbbfecf51ab84a86d56ba3370dc847b8a"
+    },
+    {
+      "repository": "takala/financial_phrasebank",
+      "revision": "8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964",
+      "path": "data/FinancialPhraseBank-v1.0.zip",
+      "url": "https://huggingface.co/datasets/takala/financial_phrasebank/resolve/8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964/data/FinancialPhraseBank-v1.0.zip",
+      "download_sha256": "0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6",
+      "transformation": "Extract Sentences_AllAgree.txt and transcode ISO-8859-1 to UTF-8.",
+      "file": "financial_phrasebank/sentences_allagree/Sentences_AllAgree.txt",
+      "rows": 2264,
+      "sha256": "dd49636bf8bf4af0f3b2066125290a4777e4e356ebe7917067c37b00fe7c4d15"
+    },
+    {
+      "repository": "allenai/social_i_qa",
+      "revision": "537a2ec8ec565adc0b70b70752893e59e024df26",
+      "path": "default/train/0000.parquet",
+      "url": "https://huggingface.co/datasets/allenai/social_i_qa/resolve/537a2ec8ec565adc0b70b70752893e59e024df26/default/train/0000.parquet",
+      "download_sha256": "7c4fabfbb03842c565303e30b84bf52189981a4c10610d2eb84ebb410a62e630",
+      "transformation": "Convert Parquet to JSONL, preserving row order and the original 1-based labels.",
+      "file": "social_i_qa/socialIQa_v1.4_trn.jsonl",
+      "rows": 33410,
+      "sha256": "f30dc4ed54ba812a7c841b620c67b5195883b6ad0e0c8282d89a09af8e7a195f"
+    },
+    {
+      "repository": "allenai/social_i_qa",
+      "revision": "537a2ec8ec565adc0b70b70752893e59e024df26",
+      "path": "default/validation/0000.parquet",
+      "url": "https://huggingface.co/datasets/allenai/social_i_qa/resolve/537a2ec8ec565adc0b70b70752893e59e024df26/default/validation/0000.parquet",
+      "download_sha256": "23c22ee065bf57b77b775f1c90e7a277a39fd39d386bd7bcc9e3f212e3f35197",
+      "transformation": "Convert Parquet to JSONL, preserving row order and the original 1-based labels.",
+      "file": "social_i_qa/socialIQa_v1.4_dev.jsonl",
+      "rows": 1954,
+      "sha256": "17c8ece78c7b3f61cb21f53ad635940620c941542799580db06df5e47bf5e77e"
+    }
+  ]
+}
