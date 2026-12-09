@@ -1,6 +1,24 @@
 # 实验数据
 
-[数据清单](huggingface-manifest.json)记录完整本地数据的 27 个文件、Hugging Face 版本、样本数及 SHA-256。仓库附有以下 18 个文件的实验用副本，各数据集适用原发布方的许可。
+## 数据集版本
+
+当前项目按 Hugging Face 的 Git 提交锁定数据版本。表中的短 SHA 链接到对应的完整提交。[数据清单](huggingface-manifest.json)记录全部 27 个文件的完整 SHA、下载地址、样本数及 SHA-256。
+
+| 数据集 | Hugging Face 仓库 | 数据配置或版本 | 固定 revision |
+| --- | --- | --- | --- |
+| AI2 ARC | `allenai/ai2_arc` | `ARC-Easy`、`ARC-Challenge` | [`210d026f`](https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453) |
+| CommonsenseQA | `tau/commonsense_qa` | 默认配置 | [`94630fe3`](https://huggingface.co/datasets/tau/commonsense_qa/tree/94630fe30dad47192a8546eb75f094926d47e155) |
+| MedMCQA | `openlifescienceai/medmcqa` | 默认配置 | [`91c6572c`](https://huggingface.co/datasets/openlifescienceai/medmcqa/tree/91c6572c454088bf71b679ad90aa8dffcd0d5868) |
+| SciQ | `allenai/sciq` | 默认配置 | [`2c94ad3e`](https://huggingface.co/datasets/allenai/sciq/tree/2c94ad3e1aafab77146f384e23536f97a4849815) |
+| Financial PhraseBank | `takala/financial_phrasebank` | v1.0 的 `sentences_allagree` 子集 | [`8d3fe0c3`](https://huggingface.co/datasets/takala/financial_phrasebank/tree/8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964) |
+| Social-i-QA | `allenai/social_i_qa` | 默认配置的训练集、验证集 | [`537a2ec8`](https://huggingface.co/datasets/allenai/social_i_qa/tree/537a2ec8ec565adc0b70b70752893e59e024df26) |
+| RACE | `ehovy/race` | `all` | [`2fec9fd8`](https://huggingface.co/datasets/ehovy/race/tree/2fec9fd81f1dc971569a9b729c43f2f0e6436637) |
+| QQP | `nyu-mll/glue` | `qqp` | [`bcdcba79`](https://huggingface.co/datasets/nyu-mll/glue/tree/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp) |
+| SST-2 | `nyu-mll/glue` | `sst2` | [`bcdcba79`](https://huggingface.co/datasets/nyu-mll/glue/tree/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/sst2) |
+
+## 文件下载与许可
+
+仓库附有以下 18 个文件的实验用副本，各数据集适用原发布方的许可。
 
 | 数据集 | 文件数 | 原作者 | 来源与许可 |
 | --- | ---: | --- | --- |
