@@ -18,7 +18,7 @@ python scripts/prepare_datasets.py
 python rl_similarity_test.py --data-only --target sciq
 ```
 
-仓库附有[数据来源与 SHA-256 清单](configs/datasets-manifest.json)。准备脚本从固定版本下载，按离线加载器要求整理 Financial PhraseBank 和 Social-i-QA，并校验源文件和转换后的文件。数据保存在 `datasets/`。默认评估任务为 ARC-Challenge、Financial PhraseBank、MedMCQA、SciQ 和 Social-i-QA。
+仓库的 [`datasets/` 目录](datasets/) 提供 18 个数据文件及其许可说明。准备脚本按[数据来源与 SHA-256 清单](configs/datasets-manifest.json)校验已有文件，并从 Hugging Face 的固定版本补齐 RACE、QQP 和 SST-2。默认评估任务为 ARC-Challenge、Financial PhraseBank、MedMCQA、SciQ 和 Social-i-QA。
 
 ## 本地模型
 
@@ -58,6 +58,6 @@ python -m unittest discover -s tests -v
 - `predictions.csv` 保存逐题预测、选择的示例、标签概率和模型调用量。
 - `suite-summary.json` 汇总多个种子的结果及按样本 ID 配对的准确率差值和 95% bootstrap 区间。
 
-结果默认写入 `summary/`。用 `--save-training-artifacts` 保存最佳策略和训练日志，用 `--checkpoint 路径 --rl-episodes 0` 评估已有策略。分割规则、标签预算、奖励函数和结果解读见[实验说明](EXPERIMENTS.md)。
+结果默认写入 `summary/`。[已归档的本地实验结果](summary/)包括历史 Llama 2 结果表、Qwen 小样本试跑和完整 Qwen 实验中止前的日志。用 `--save-training-artifacts` 保存最佳策略和训练日志，用 `--checkpoint 路径 --rl-episodes 0` 评估已有策略。分割规则、标签预算、奖励函数和结果解读见[实验说明](EXPERIMENTS.md)。
 
-实现主要位于 `icl/`。检索、标签评分、搜索与 PPO 分别在 `retrieval.py`、`scoring.py`、`selection.py` 和 `ppo.py` 中。仓库包含代码、测试和实验配置，模型权重与数据需从原发布方获取。
+实现主要位于 `icl/`。检索、标签评分、搜索与 PPO 分别在 `retrieval.py`、`scoring.py`、`selection.py` 和 `ppo.py` 中。模型权重由原发布方提供。

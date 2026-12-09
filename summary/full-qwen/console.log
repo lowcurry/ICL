@@ -1,0 +1,19 @@
+Waiting for the formal-weight pilot.
+Pilot verified. Starting the full ablation suite.
+Generating train split: 0 examples [00:00, ? examples/s]
+Generating train split: 1119 examples [00:00, 516158.16 examples/s]
+Generating train split: 0 examples [00:00, ? examples/s]
+Generating train split: 299 examples [00:00, 440188.45 examples/s]
+Generating train split: 0 examples [00:00, ? examples/s]
+Generating train split: 1172 examples [00:00, 842021.97 examples/s]
+ARC-Challenge | rl/tfidf | 4-shot | seed 11
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.13s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.16s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:08<00:06,  3.28s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:13<00:03,  3.62s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  3.09s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  3.04s/it]
+lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

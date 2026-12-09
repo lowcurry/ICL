@@ -1,0 +1,187 @@
+{
+  "config": {
+    "target_dataset_name": "financial_phrasebank",
+    "model_name": "models/qwen3-8b-base",
+    "reward_model_name": "models/qwen3-1.7b-base",
+    "embedding_model": "models/all-MiniLM-L6-v2",
+    "dataset_root": "datasets",
+    "results_dir": "summary/pilot",
+    "device": "auto",
+    "seed": 42,
+    "sample_seed": 42,
+    "k": 2,
+    "target_pool_size": 2,
+    "target_label_budget": 4,
+    "unlabeled_pool_size": 64,
+    "dev_size": 16,
+    "source_pool_size_per_dataset": 16,
+    "max_candidates": 4,
+    "retrieval": "tfidf",
+    "selection_mode": "rl",
+    "eval_sampling": "natural",
+    "disable_source_filter": false,
+    "disable_semantic_retrieval": false,
+    "deterministic_train_candidate_pool": true,
+    "beam_size": 4,
+    "branch_factor": 4,
+    "rerank_candidates": 3,
+    "eval_label_rerank_topn": 1,
+    "max_input_length": 384,
+    "scoring_batch_size": 1,
+    "scoring_token_budget": 8192,
+    "lens_layers": 6,
+    "reward_strategy": "gold",
+    "gold_weight": 1.0,
+    "diversity_weight": 0.15,
+    "token_cost_weight": 0.1,
+    "terminal_weight": 1.0,
+    "rl_episodes": 1,
+    "hidden_dim": 256,
+    "dropout": 0.0,
+    "update_epochs": 4,
+    "update_every_episodes": 8,
+    "minibatch_size": 64,
+    "learning_rate": 0.0003,
+    "advantage": "gae",
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "validate_every_updates": 5,
+    "checkpoint": "",
+    "save_training_artifacts": false,
+    "calibrate": false,
+    "deterministic": false,
+    "output_mode": "full",
+    "quiet": false
+  },
+  "resolved": {
+    "device": "mps",
+    "eval_model": "models/qwen3-8b-base",
+    "reward_model": "models/qwen3-1.7b-base",
+    "eval_model_id": "Qwen/Qwen3-8B-Base@49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+    "reward_model_id": "Qwen/Qwen3-1.7B-Base@ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "eval_dtype": "torch.float16",
+    "reward_dtype": "torch.float16",
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "datasets": "3.6.0",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "audit": {
+    "dataset_root": "datasets",
+    "dataset_manifest_sha256": "af8a3a27721b05e8bf12f96ecbebb6642088061a99f2f5dadb0dc6c164d2b7b7",
+    "training_ids": [
+      "financial_phrasebank/train/230/308f1b9cf40b",
+      "financial_phrasebank/train/52/20f61bc29c94",
+      "financial_phrasebank/train/1522/59999409e3be"
+    ],
+    "dev_ids": [
+      "financial_phrasebank/train/1313/916b268ae330"
+    ],
+    "evaluation_ids": [
+      "financial_phrasebank/test/328/bd30884fa360",
+      "financial_phrasebank/test/58/4805b6db6010"
+    ],
+    "source_ids": [
+      "sst2/train/56407/d1c7f6a52a9a",
+      "sst2/train/39797/71a9b608454a",
+      "sst2/train/25238/2fa99d4d5bfc",
+      "sst2/train/23360/88d57818a741",
+      "sst2/train/41254/8635b7ef3a36",
+      "sst2/train/35494/0a3ddde2e722",
+      "sst2/train/17678/35fb49d4590d",
+      "sst2/train/56342/ef4ff471ad0f",
+      "sst2/train/2243/9d29d7990300",
+      "sst2/train/37098/1769d44f74d7",
+      "sst2/train/18649/d70112e64d81",
+      "sst2/train/20886/b9f3dcb57d8d",
+      "sst2/train/32976/9c902dae73c3",
+      "sst2/train/205/f4e4ee37e5d0",
+      "sst2/train/59232/822d329f9e20",
+      "sst2/train/11465/136e38d46104"
+    ],
+    "annotated_training": 3,
+    "annotated_dev": 1,
+    "training_label_counts": {
+      "neutral": 3
+    },
+    "dev_label_counts": {
+      "negative": 1
+    },
+    "evaluation_label_counts": {
+      "neutral": 1,
+      "negative": 1
+    },
+    "source": {
+      "qqp": {
+        "available": 363846,
+        "eligible": 0,
+        "sampled": 0
+      },
+      "commonsense_qa": {
+        "available": 1221,
+        "eligible": 0,
+        "sampled": 0
+      },
+      "ARC-Easy": {
+        "available": 2241,
+        "eligible": 0,
+        "sampled": 0
+      },
+      "race": {
+        "available": 87866,
+        "eligible": 0,
+        "sampled": 0
+      },
+      "sst2": {
+        "available": 67349,
+        "eligible": 66978,
+        "sampled": 16
+      }
+    },
+    "closed_set_labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "metrics": {
+    "n": 2,
+    "correct": 2,
+    "accuracy": 1.0,
+    "macro_f1": 0.6666666666666666,
+    "ece": 0.054747045040130615,
+    "brier": 0.004510896056154743,
+    "nll": 0.05630274560662988,
+    "maxprob": 0.9452529549598694,
+    "margin": 0.9157456532120705,
+    "entropy": 0.24993687467940506,
+    "mean_exemplar_cosine": 0.05230770471112714,
+    "mean_latency_ms": 47598.600562501815,
+    "truncated_prompts": 0,
+    "reliability_bins": [
+      {
+        "bin": 9,
+        "count": 2,
+        "mean_confidence": 0.9452529549598694,
+        "accuracy": 1.0
+      }
+    ],
+    "training_seconds": 103.82243487500091,
+    "reward_score_requests": 54,
+    "eval_score_requests": 6,
+    "reward_forward_calls": 34,
+    "eval_forward_calls": 6
+  },
+  "fit_ids": [
+    "financial_phrasebank/train/52/20f61bc29c94"
+  ],
+  "calibration": {
+    "requested": false,
+    "temperature": null,
+    "dev_examples": 0
+  }
+}
